@@ -13,15 +13,13 @@ lib.mkModule "discord" config {
         vencord = {
           enable = false;
           # still relevant for vesktop even if not enabled here
-          package = pkgs.local.vencord;
-          # !!! ^ currently using local version
-          # newer than unstable or vesktop doesnt even start
+          package = pkgs.vencord;
         };
       };
       # use vesktop instead (wayland optimized discord client)
       vesktop = {
         enable = true;
-        package = pkgs.unstable.vesktop;
+        package = pkgs.vesktop;
       };
 
       config.plugins = {

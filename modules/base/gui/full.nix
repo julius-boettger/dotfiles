@@ -19,7 +19,6 @@ args@{ config, lib, pkgs, ... }:
 
     environment.systemPackages = with pkgs; [
       ### gui
-      collabora-desktop # office suite
       gimp-with-plugins # image editor
       darktable # photo editor and raw developer
       inkscape-with-extensions # vector graphic editor
@@ -35,6 +34,11 @@ args@{ config, lib, pkgs, ... }:
       #font-manager # font manager
       #pitivi # video editor
       #tenacity # audio recorder and editor
+
+      # office suites
+      #libreoffice
+      #collabora-desktop
+      onlyoffice-desktopeditors
 
       ### cli
       dunst # for better notify-send with dunstify
