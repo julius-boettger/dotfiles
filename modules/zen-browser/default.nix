@@ -22,14 +22,14 @@ lib.mkModule "zen-browser" config {
           bitwarden
           languagetool
           tampermonkey
+          sponsorblock
+          historyblock # add search engine url!
           ublock-origin
           decentraleyes
           privacy-badger
           consent-o-matic
           zotero-connector
           return-youtube-dislikes
-          # and the following (that are not available here):
-          # HistoryBlock (e.g. for search engine)
         ];
 
         extraConfig = ''
