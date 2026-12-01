@@ -5,6 +5,8 @@
     --zen-big-shadow: transparent !important;
     /* right and bottom margin of webview container */
     --zen-element-separation: 0px;
+    /* somehow fixes text color of items in dropdown menus */
+    color-scheme: dark;
 }
 
 @media (prefers-color-scheme: dark) {

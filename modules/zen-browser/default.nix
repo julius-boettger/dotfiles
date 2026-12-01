@@ -64,7 +64,9 @@ lib.mkModule "zen-browser" config {
           crust = "#1F1E20";
         };
         glass = {
-          background = "rgba(38, 37, 39, 0.5)";
+          # careful with making this too transparent, this is also
+          # used for the right click menu and dropdown backgrounds 
+          background = "rgba(38, 37, 39, 0.666)";
           blurRadius = "25px";
         };
       };
