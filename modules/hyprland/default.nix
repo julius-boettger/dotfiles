@@ -23,8 +23,8 @@ lib.mkModule "hyprland" config {
 
   environment.systemPackages = with pkgs; [
     # must-haves according to hyprland wiki
-    libsForQt5.qt5.qtwayland
-               qt6.qtwayland
+    qt5.qtwayland
+    qt6.qtwayland
     # move all hyprland clients to a single workspace
     (lib.writeScriptFile "hyprctl-collect-clients" ./hyprctl-collect-clients.sh)
   ];

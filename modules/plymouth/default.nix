@@ -12,9 +12,6 @@ let
 in
 lib.mkModule "plymouth" config {
   boot = {
-    # run plymouth early (for disk encryption password)
-    initrd.systemd.enable = true;
-
     plymouth = {
       enable = true;
       inherit theme;
@@ -30,7 +27,6 @@ lib.mkModule "plymouth" config {
 
     # show less text during boot
     consoleLogLevel = 0;
-    initrd.verbose = false;
     kernelParams = [
       "quiet"
       "splash"

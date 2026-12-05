@@ -21,7 +21,7 @@ args@{ config, lib, pkgs, ... }:
 
     environment.systemPackages = with pkgs; [
       acpi # get battery info like remaining time to (dis)charge
-      unstable.nwg-displays # control (external) display configuration
+      nwg-displays # control (external) display configuration
       brightnessctl # control display brightness
       (lib.writeScript "reset-monitors" ''
         # clear nwg-displays config

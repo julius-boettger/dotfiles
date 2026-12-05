@@ -104,10 +104,6 @@ hl.config({
         -- disable all shadow stuff
         shadow = {
             enabled = false,
-            range = 0,
-            render_power = 1,
-            color = "rgba(00000000)",
-            scale = 0.0,
         },
     },
     misc = {
@@ -135,6 +131,10 @@ hl.config({
     cursor = {
         inactive_timeout = 3, -- seconds
     },
+    render = {
+        -- disable auto-switching to HDR on fullscreening windows
+        cm_auto_hdr = 0, 
+    }
     --ecosystem = { no_update_news = true, },
 })
 

@@ -111,7 +111,7 @@ args@{ config, lib, pkgs, ... }:
     qt = {
       enable = true;
       style = "adwaita-dark";
-      platformTheme = "gtk2";
+      platformTheme = "gnome";
     };
 
     # use keyd to emulate ctrl+alt being equal to altgr,
@@ -148,6 +148,7 @@ args@{ config, lib, pkgs, ... }:
       gtk.font.size = 10;
       # cursor theme
       home.pointerCursor = {
+        enable = true;
         gtk.enable = true;
         x11.enable = true;
         package = pkgs.capitaine-cursors;

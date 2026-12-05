@@ -16,7 +16,7 @@ in
       port = cfg.port;
       host = "0.0.0.0";
       openFirewall = true;
-      package = pkgs.unstable.immich; # because stable was insecure 
+      package = pkgs.immich;
       machine-learning.enable = false;
       accelerationDevices = null; # all available devices
       settings.server.externalDomain = "https://photos.juliusboettger.com";

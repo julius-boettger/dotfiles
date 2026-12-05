@@ -8,7 +8,7 @@ lib.mkModule "rofi" config {
     programs.rofi = {
       enable = true;
       theme = "transparent"; # own theme
-      terminal = "${pkgs.alacritty}/bin/alacritty";
+      settings.terminal = "${pkgs.alacritty}/bin/alacritty";
     };
 
     # write rofimoji config file

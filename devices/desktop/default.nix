@@ -86,6 +86,4 @@ args@{ config, pkgs, ... }:
     };
     wantedBy = [ "sleep.target" ];
   };
-  # currently necessary
-  nixpkgs.config.permittedInsecurePackages = [ "mbedtls-2.28.10" ];
 }
