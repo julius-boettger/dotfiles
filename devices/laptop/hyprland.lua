@@ -32,14 +32,6 @@ hl.config({
     },
 })
 
--- fix flameshot
-hl.window_rule({
-    match = {
-        initial_title = "flameshot",
-    },
-    size = {"monitor_w", "monitor_h"},
-})
-
 -- adjust keyboard backlight brightness (holdable)
 hl.bind("SUPER + CTRL + SHIFT + down", hl.dsp.exec_cmd("brightnessctl -d platform::kbd_backlight s 1-"), { repeating = true})
 hl.bind("SUPER + CTRL + SHIFT + up", hl.dsp.exec_cmd("brightnessctl -d platform::kbd_backlight s 1+"), { repeating = true })

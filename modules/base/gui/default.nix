@@ -187,9 +187,6 @@ args@{ config, lib, pkgs, ... }:
             startupLaunch = false;
             disabledTrayIcon = true;
             showDesktopNotification = false;
-            # wayland
-            useGrimAdapter = true;
-            disabledGrimWarning = true;
         };
       };
     };

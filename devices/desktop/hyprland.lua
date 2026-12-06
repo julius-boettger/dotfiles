@@ -41,14 +41,6 @@ for _, match in ipairs({{ xdg_tag = "proton-game" }, { initial_class = "steam_ap
     })
 end
 
--- fix flameshot
-hl.window_rule({
-    match = {
-        initial_title = "flameshot",
-    },
-    size = {4480, 1440},
-})
-
 -- nvidia gpu config
 hl.env("LIBVA_DRIVER_NAME", "nvidia")
 hl.env("__GLX_VENDOR_LIBRARY_NAME", "nvidia")

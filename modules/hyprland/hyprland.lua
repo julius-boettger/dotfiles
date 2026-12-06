@@ -39,19 +39,19 @@ hl.window_rule({ match = { class = "gcr-prompter" },                  opacity = 
 hl.window_rule({ match = { class = "Lxpolkit" },                      opacity = 0.8 })
 hl.window_rule({ match = { class = "spotify" },                       opacity = 0.8 })
 
--- flameshot (https://github.com/flameshot-org/flameshot/issues/2978)
--- TODO: fix, also see device-specific config
+-- flameshot
 hl.window_rule({
     name  = "flameshot",
     match = {
         initial_title = "flameshot",
     },
-    move = { 0, 0 },
-    monitor = 0,
-    rounding = 0,
     pin = true,
-    float = true,
+    fullscreen = true,
+
     no_anim = true,
+    no_blur = true,
+    border_size = 0,
+    rounding = 0,
 })
 
 ---- layer rules
