@@ -21,7 +21,7 @@
         },
         {
             "type": "terminal",
-            "format": "{5}"
+            "format": "{1}"
         },
         {
             "type": "colors",
