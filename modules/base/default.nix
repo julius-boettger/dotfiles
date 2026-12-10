@@ -91,6 +91,7 @@ args@{ config, lib, pkgs, ... }:
       "users"
       "wheel"
       "networkmanager"
+      "dialout" # for access to serial devices from browser
     ];
   };
 
