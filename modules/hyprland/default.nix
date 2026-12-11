@@ -54,10 +54,7 @@ lib.mkModule "hyprland" config {
     xdg.configFile = {
       "hypr/base.lua".source = config.lib.file.mkOutOfStoreSymlink "/etc/dotfiles/modules/hyprland/hyprland.lua";
       "hypr/device.lua".source = config.lib.file.mkOutOfStoreSymlink "/etc/dotfiles/devices/${sysconfig.name}/hyprland.lua";
-      "hypr/hyprsplit" = {
-        source = "${(lib.getPkgs "hyprsplit").hyprsplitlua}/share/hyprsplit";
-        recursive = true;
-      };
+      "hypr/hyprsplit/init.lua".source = "${(lib.getPkgs "hyprsplit").hyprsplitlua}/share/hyprsplit/init.lua";
     };
 
     programs.hyprlock = {

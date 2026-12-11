@@ -471,15 +471,15 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1781205112,
-        "narHash": "sha256-PaoUtmk+qIP/ESdxkxnY7mUMpMHjix88qu22R5GLQqE=",
-        "owner": "shezdy",
+        "lastModified": 1797001857,
+        "narHash": "sha256-J1vx7kB98J8WgEgE3/wvTwDQn4TT07pNqhzG/TEcC8E=",
+        "owner": "julius-boettger",
         "repo": "hyprsplit",
-        "rev": "6b00b677d8905fb38779c91e12d6294e0e586a44",
+        "rev": "81a49bd93362c2928b8d6ec6c4d728a81d8a26bb",
         "type": "github"
       },
       "original": {
-        "owner": "shezdy",
+        "owner": "julius-boettger",
         "repo": "hyprsplit",
         "type": "github"
       }

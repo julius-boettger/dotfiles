@@ -13,7 +13,8 @@
 
     ### other
     # hyprland plugin for better multi-monitor workspaces
-    hyprsplit.url ="github:shezdy/hyprsplit";
+    # (own fork to fix bug)
+    hyprsplit.url ="github:julius-boettger/hyprsplit";
     # secret management with sops
     sops-nix = { url = "github:Mic92/sops-nix";
       inputs.nixpkgs.follows = "nixpkgs"; };
