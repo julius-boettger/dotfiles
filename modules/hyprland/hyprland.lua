@@ -10,6 +10,8 @@ hl.env("AWWW_TRANSITION", "wipe")
 hl.env("AWWW_TRANSITION_FPS", 144)
 hl.env("AWWW_TRANSITION_STEP", 255)
 hl.env("AWWW_TRANSITION_ANGLE", 45)
+-- disable GTK apps managing their own background effects to force blur on them 
+hl.env("GDK_WAYLAND_DISABLE","ext_background_effect_manager_v1")
 
 ---- start background processes
 -- set wallpaper and border color with awww
@@ -38,6 +40,9 @@ hl.window_rule({ match = { class = "org.gnome.Nautilus" },            opacity = 
 hl.window_rule({ match = { class = "gcr-prompter" },                  opacity = 0.8 })
 hl.window_rule({ match = { class = "Lxpolkit" },                      opacity = 0.8 })
 hl.window_rule({ match = { class = "spotify" },                       opacity = 0.8 })
+
+-- zen browser: fix tabs in toolbar disappearing on maximize/fullscreen
+hl.window_rule({ match = { class = "zen" }, fullscreen_state = "0 0" })
 
 -- flameshot
 hl.window_rule({
@@ -112,6 +117,7 @@ hl.config({
         -- black background by default
         force_default_wallpaper = 0,
         disable_hyprland_logo = true,
+        disable_splash_rendering = true,
         background_color = "rgb(000000)",
     },
     input = {
