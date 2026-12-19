@@ -18,6 +18,7 @@ lib.mkModule "zen-browser" config {
         userChrome.source = config.lib.file.mkOutOfStoreSymlink
           "/etc/dotfiles/modules/zen-browser/userChrome.css";
 
+        # search in https://github.com/nix-community/nur-combined/blob/main/repos/rycee/pkgs/firefox-addons/addons.json
         extensions.packages = with extensions; [
           bitwarden
           languagetool
@@ -30,6 +31,7 @@ lib.mkModule "zen-browser" config {
           consent-o-matic
           zotero-connector
           return-youtube-dislikes
+          # YouTube Custom Loop
         ];
 
         extraConfig = ''
