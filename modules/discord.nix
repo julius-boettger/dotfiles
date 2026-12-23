@@ -6,27 +6,22 @@ lib.mkModule "discord" config {
   home-manager.users.${config.username} = { config, sysconfig, ... }: {
     programs.nixcord = {
       enable = true;
-      # disable discord (enabled by default)
-      discord = {
-        enable = false;
-        openASAR.enable = false;
-        vencord = {
-          enable = false;
-          # still relevant for vesktop even if not enabled here
-          package = pkgs.vencord;
-        };
-      };
-      # use vesktop instead (wayland optimized discord client)
+
+      # wayland optimized discord client
       vesktop = {
         enable = true;
         package = pkgs.vesktop;
+        # use vencord bundled with vesktop
+        useSystemVencord = false;
       };
 
       config.plugins = {
         fakeNitro.enable = true;
         crashHandler.enable = true;
         volumeBooster.enable = true;
-        notificationVolume.enable = true;
+        # menu to change screenshare settings while sharing
+        webScreenShare.enable = true;
+        # fixes e.g. increasing cpu usage
         webScreenShareFixes.enable = true;
       };
     };
