@@ -48,7 +48,8 @@ args@{ config, lib, pkgs, ... }:
       baobab # disk usage analyzer
       gnome-disk-utility
       unstable.obsidian # PROPRIETARY notes (unstable for startup error fix)
-      spotify # PROPRIETARY
+      spotify # PROPRIETARY music
+      sone # tidal music player
       gnome-themes-extra # just having this installed avoids warnings in some apps
       adwaita-icon-theme # just having this installed fixes issues in some apps
       # icon theme

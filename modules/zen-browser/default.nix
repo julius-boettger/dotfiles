@@ -32,6 +32,7 @@ lib.mkModule "zen-browser" config {
           zotero-connector
           return-youtube-dislikes
           # YouTube Custom Loop
+          # Hide Youtube-Shorts
         ];
 
         extraConfig = ''
