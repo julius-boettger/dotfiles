@@ -32,8 +32,8 @@
     nix-minecraft.url = "github:Infinidoge/nix-minecraft";
     # declarative easyroam (eduroam) wifi configuration
     nix-easyroam.url = "github:0x5a4/nix-easyroam";
-    # nixos on raspberry pi (5)
-    nixos-raspberrypi.url = "github:nvmd/nixos-raspberrypi/main";
+    # nixos on raspberry pi (5) (revision of 26.11 PR https://github.com/nvmd/nixos-raspberrypi/pull/305)
+    nixos-raspberrypi.url = "github:nvmd/nixos-raspberrypi?rev=6a3aa79be61426965b1e563866ed28b8d1bed32c";
 
     ### other nix-community stuff
     # declarative disk management
