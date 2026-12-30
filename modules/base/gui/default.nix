@@ -47,7 +47,7 @@ args@{ config, lib, pkgs, ... }:
       xarchiver # archive manager
       baobab # disk usage analyzer
       gnome-disk-utility
-      unstable.obsidian # PROPRIETARY notes (unstable for startup error fix)
+      obsidian # PROPRIETARY notes
       spotify # PROPRIETARY music
       sone # tidal music player
       gnome-themes-extra # just having this installed avoids warnings in some apps
