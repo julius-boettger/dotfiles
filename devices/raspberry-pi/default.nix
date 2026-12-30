@@ -26,6 +26,7 @@ args@{ pkgs, ... }:
     immich = { enable = true;            port = 3000;
                                        ppport = 2135; };
     ntfy = { enable = true;              port = 8523; };
+    pinepods = { enable = true;          port = 8040; };
     obsidian-livesync = { enable = true; port = 5984; };
     #ai-chatbot.enable = true; # configure port on next use
 
