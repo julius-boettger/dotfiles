@@ -94,12 +94,17 @@
             config.allowUnfree = true;
           };
 
-          pkgs          = import inputs.nixpkgs          pkgs-config;
-          pkgs-unstable = import inputs.nixpkgs-unstable pkgs-config;
+          default-nixpkgs = if name == "raspberry-pi" then
+            inputs.nixpkgs-pi
+          else
+            inputs.nixpkgs;
+
+          pkgs          = import default-nixpkgs          pkgs-config;
+          pkgs-unstable = import  inputs.nixpkgs-unstable pkgs-config;
           pkgs-local    = import ./packages { inherit pkgs; };
 
           # add some helper functions to lib
-          lib = inputs.nixpkgs.lib.extend (final: prev: inputs.home-manager.lib // {
+          lib = default-nixpkgs.lib.extend (final: prev: inputs.home-manager.lib // {
             getNixpkgs  = input: import inputs.${input} pkgs-config;
             getPkgs     = input: inputs.${input}.packages.${system};
             writeScript     = pkgs.writeShellScriptBin;
@@ -113,15 +118,13 @@
           });
 
           # attributes of this set can be taken as function arguments in modules like modules/base/default.nix
-          specialArgs = { inherit inputs lib; };
-
-          # nixos-raspberrypi uses own nixosSystem function that additionally needs nixpkgs supplied
-          nixosSystemFunction = if name == "raspberry-pi" then
-            arg: inputs.nixos-raspberrypi.lib.nixosSystem (arg // { nixpkgs = inputs.nixpkgs-pi; })
-          else
-            lib.nixosSystem;
+          specialArgs = {
+            inherit inputs lib;
+            # required by nixos-raspberrypi if using normal lib.nixosSystem
+            inherit (inputs) nixos-raspberrypi;
+          };
         in
-        nixosSystemFunction {
+        lib.nixosSystem {
           # make specialArgs available for nixos system
           inherit system specialArgs;
           # include nix config

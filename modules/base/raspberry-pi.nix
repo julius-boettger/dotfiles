@@ -6,6 +6,9 @@
 args@{ config, lib, pkgs, inputs, ... }:
 {
   imports = with inputs.nixos-raspberrypi.nixosModules; [
+    # required if using normal lib.nixosSystem
+    inputs.nixos-raspberrypi.lib.inject-overlays
+
     sd-image # enable building sd-card image
     trusted-nix-caches
 
