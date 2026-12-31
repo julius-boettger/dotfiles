@@ -59,6 +59,8 @@
     lamp-server.url = "github:julius-boettger/lamp-server-rust";
     # control smart plug for reptile terrarium lamp
     terralux-backend.url = "github:julius-boettger/terralux-backend";
+    # add new song releases to tidal playlist
+    tidal-release-playlist.url = "github:julius-boettger/tidal-release-playlist";
     # host own website
     website = { url = "github:julius-boettger/website";
       inputs.nixpkgs.follows = "nixpkgs"; };
