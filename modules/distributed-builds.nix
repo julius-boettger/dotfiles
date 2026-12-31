@@ -16,5 +16,9 @@ lib.mkModule "distributed-builds" config {
       User ${config.username}
   '';
 
+  # for flake-rebuild-remote: don't require substituters to be signed
+  # (because raspberry-pi isn't) 
+  nix.settings.require-sigs = false;
+
   networking.hosts."192.168.178.254" = [ "raspberry-pi.local" ];
 }
