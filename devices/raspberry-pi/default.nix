@@ -29,10 +29,13 @@ args@{ pkgs, ... }:
     obsidian-livesync = { enable = true; port = 5984; };
     #ai-chatbot.enable = true; # configure port on next use
 
-    # other
+    # just local port
     lamp-server.enable = true;       # port =  9000 hard-coded
     terralux-backend.enable = true;  # port =  5000 hard-coded
     #blocky.enable = true;           # port =    53 dns
     #minecraft-server.enable = true; # port = 25565 default
+
+    # other (no port)
+    tidal-release-playlist.enable = true;
   };
 }
