@@ -148,7 +148,7 @@ function flake-rebuild-remote
     # build locally with nice output
     # use target host as extra substituter to copy from
     # its nix store instead of rebuilding what it already has
-    # `--option require-sigs false` might be necessary as target hosts nix store is not signed
+    # `require-sigs false` is necessary as target hosts nix store is not signed
     nh os build -H $argv[1] \
         -d always \
         -o $configPath \
@@ -156,6 +156,7 @@ function flake-rebuild-remote
         /etc/dotfiles \
         -- \
         --option extra-substituters "ssh-ng://$argv[1]" \
+        --option require-sigs false \
         $impure \
         $argv[2..-1]
     # exit on fail
