@@ -1041,11 +1041,11 @@
     },
     "nixpkgs_9": {
       "locked": {
-        "lastModified": 1798271609,
-        "narHash": "sha256-RyqXT19cGiIB62mtaHsO+FqelbvC+LbF0q211xQyCxY=",
+        "lastModified": 1798707818,
+        "narHash": "sha256-TbqgSnCgbXo0j6r/7eFWSHj5cYQFL4CGfG7kNivfRgU=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "08188e72276848880a783b2a36619fe3766f3173",
+        "rev": "11059ad89cac3bcc4be50a035eeceb52e0545eec",
         "type": "github"
       },
       "original": {
@@ -1264,11 +1264,11 @@
         "systems": "systems_5"
       },
       "locked": {
-        "lastModified": 1798676626,
-        "narHash": "sha256-lu1cFdsRiqUv0CLsJ1kG5W6ynHNoc7rpWB4/xKcBxwc=",
+        "lastModified": 1798846183,
+        "narHash": "sha256-xdaFYlviP6KUgMS9ETDQvDhfDTVqX3g4ptyconk2CRw=",
         "owner": "julius-boettger",
         "repo": "tidal-release-playlist",
-        "rev": "561e2e8459e8b00fa6071ea1567f94b5d9f3245d",
+        "rev": "6d03f1140748140e194432c81caab61d59739539",
         "type": "github"
       },
       "original": {
