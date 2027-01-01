@@ -17,6 +17,14 @@ args@{ config, lib, pkgs, ... }:
       openFirewall = true;
     };
 
+    services.flatpak = {
+      enable = true;
+      update.onActivation = true;
+      packages = [
+        "com.gooseberrydevelopment.pinepods" # self-hosted podcasts
+      ];
+    };
+
     environment.systemPackages = with pkgs; [
       ### gui
       gimp-with-plugins # image editor

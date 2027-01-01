@@ -34,6 +34,8 @@
     nix-easyroam.url = "github:0x5a4/nix-easyroam";
     # nixos on raspberry pi (5) (main branch is not on 26.11 yet)
     nixos-raspberrypi.url = "github:nvmd/nixos-raspberrypi/develop";
+    # declarative flatpaks
+    nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=latest";
 
     ### other nix-community stuff
     # declarative disk management
@@ -142,6 +144,7 @@
             # make some options available
             inputs.disko.nixosModules.disko # disk management
             inputs.nur.modules.nixos.default # NUR package overlay
+            inputs.nix-flatpak.nixosModules.nix-flatpak
             inputs.nix-easyroam.nixosModules.nix-easyroam
             inputs.home-manager.nixosModules.home-manager
 
