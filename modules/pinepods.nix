@@ -22,16 +22,19 @@ in
       }
     '';
 
-    virtualisation.oci-containers.containers.pinepods = {
-      image = "docker.io/madeofpendletonwool/pinepods:${tag}";
-      ports = [ "${toString cfg.port}:8040" ]; # latter has to be 8040 (internal)
-      volumes = map (dir: "${base}/${dir}:/opt/pinepods/${dir}") dirs;
-      environment = {
-        HOSTNAME = "https://${domain}";
-        TZ = "Europe/Berlin"; # just for the container
-        # necessary to not run as root
-        PUID = uid;
-        PGID = gid;
+    virtualisation.oci-containers = {
+      backend = "docker"; # because podman didn't want to build
+      containers.pinepods = {
+        image = "docker.io/madeofpendletonwool/pinepods:${tag}";
+        ports = [ "${toString cfg.port}:8040" ]; # latter has to be 8040 (internal)
+        volumes = map (dir: "${base}/${dir}:/opt/pinepods/${dir}") dirs;
+        environment = {
+          HOSTNAME = "https://${domain}";
+          TZ = "Europe/Berlin"; # just for the container
+          # necessary to not run as root
+          PUID = uid;
+          PGID = gid;
+        };
       };
     };
   
