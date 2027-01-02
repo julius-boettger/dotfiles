@@ -12,7 +12,7 @@ buffers=$(echo $nums | awk '{print $3}' | { read kb; echo $((kb / 1000)); })
  cached=$(echo $nums | awk '{print $4}' | { read kb; echo $((kb / 1000)); })
    srec=$(echo $nums | awk '{print $5}' | { read kb; echo $((kb / 1000)); })
 
-used=$(($total - $free - $buffers - $cached - $srec))
+used=$((total - free - buffers - cached - srec))
 
 used_percent=$(( used * 100 / total ))
 
